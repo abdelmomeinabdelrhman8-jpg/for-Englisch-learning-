@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصتي التعليمية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo"><i class="fas fa-graduation-cap"></i> أكاديميتي</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="active">الرئيسية</a></li>
+                <li><a href="#courses">الكورسات</a></li>
+                <li><a href="#features">المميزات</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>تعلم مهارات المستقبل اليوم</h1>
+            <p>اكتشف آلاف الدورات التعليمية عبر الإنترنت مع أفضل الخبراء في مجالات البرمجة، التصميم، وإدارة الأعمال.</p>
+            
+            <a href="#courses" class="btn">ابدأ التعلم الآن</a>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2 class="section-title">لماذا تختار منصتنا؟</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-laptop-code fa-3x"></i>
+                <h3>محتوى متجدد</h3>
+                <p>دورات تدريبية مواكبة لمتطلبات سوق العمل وتحديثات مستمرة.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-certificate fa-3x"></i>
+                <h3>شهادات معتمدة</h3>
+                <p>احصل على شهادة إتمام موثقة تدعم سيرتك الذاتية بعد كل دورة.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-user-tie fa-3x"></i>
+                <h3>مدربون خبراء</h3>
+                <p>تعلم على أيدي أفضل المتخصصين ذوي الخبرة العملية في المجال.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2 class="section-title">أحدث الكورسات المتاحة</h2>
+        
+        <div class="search-container">
+            <input type="text" id="courseSearch" placeholder="ابحث عن كورس معين...">
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+            <div class="course-card" data-title="برمجة الويب">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1547658719-da2b51169166?w=500');"></div>
+                <div class="course-info">
+                    <span class="badge">تطوير الويب</span>
+                    <h3>دورة تطوير الويب المتكاملة (HTML, CSS, JS)</h3>
+                    <p>ابدأ رحلتك من الصفر وحتى الاحتراف في بناء المواقع الإلكترونية.</p>
+                    <div class="course-footer">
+                        <span class="price">مجاني</span>
+                                      <button class="btn-enroll" onclick="enrollAlert('تطوير الويب')">سجل الآن</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card" data-title="تصميم واجهات المستخدم ui ux">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=500');"></div>
+                <div class="course-info">
+                    <span class="badge">تصميم</span>
+                    <h3>تصميم واجهات المستخدم UI/UX</h3>
+                    <p>تعلم أسس ومبادئ التصميم وتجربة المستخدم باستخدام Figma.</p>
+                    <div class="course-footer">
+                        <span class="price">50$</span>
+                        <button class="btn-enroll" onclick="enrollAlert('UI/UX')">سجل الآن</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card" data-title="ذكاء اصطناعي">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780efad99a?w=500');"></div>
+                <div class="course-info">
+                    <span class="badge">ذكاء اصطناعي</span>
+                    <h3>مقدمة في الذكاء الاصطناعي</h3>
+                    <p>تعرف على مفاهيم تعلم الآلة والشبكات العصبية وتطبيقاتها الحديثة.</p>
+                    <div class="course-footer">
+                        <span class="price">99$</span>
+                        <button class="btn-enroll" onclick="enrollAlert('الذكاء الاصطناعي')">سجل الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <p>جميع الحقوق محفوظة &copy; 2026 | أكاديميتي التعليمية</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
